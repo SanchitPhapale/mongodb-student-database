@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>MongoDB</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+
+    <nav class="navbar">
+      <div class="logo">MongoDB Demo</div>
+
+      <div class="status">MongoDB</div>
+    </nav>
+    <main>
+      <section class="hero">
+        <p class="tag">DBMS MICROPROJECT</p>
+
+        <h1>MongoDB Student Database</h1>
+
+        <p class="description">
+          Add student details and store them in MongoDB.
+        </p>
+      </section>
+    </main>
+
+    <section class="student-section">
+      <div class="form-card">
+        <h2>Add Student</h2>
+
+        <form id="studentForm">
+          <label for="name">Name</label>
+
+          <input
+            type="text"
+            id="name"
+            placeholder="Enter student name"
+            required
+          />
+
+          <label for="branch">Branch</label>
+
+          <input
+            type="text"
+            id="branch"
+            placeholder="Computer Engineering"
+            required
+          />
+
+          <label for="year">Year</label>
+
+          <select id="year" required>
+            <option value="">Select Year</option>
+            <option value="1">1st Year</option>
+            <option value="2">2nd Year</option>
+            <option value="3">3rd Year</option>
+          </select>
+
+          <button type="submit">Add Student</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="records-section">
+      <h2>Student Records</h2>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Branch</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+
+          <tbody id="studentsList">
+            <!-- MongoDB data will appear here -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>MongoDB Student Database</p>
+
+      <span>
+        © 2026 All Rights Reserved by
+        <a
+          href="https://my-website-manager.phapalesanchu12.workers.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          SanchitBuilds.com
+        </a>
+      </span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
